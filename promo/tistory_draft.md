@@ -1,8 +1,8 @@
 # 티스토리 발행용 초안 — PC 주변기기 10초 테스트기
 
 - **블로그**: 티스토리 블로그(기존 운영 중) · 카테고리 `무료 프로그램`
-- **상태**: 📝 초안 (배포 후 발행 예정)
-- **앱 주소(배포 시 `yuseonghwang`를 계정 이름으로 치환)**: https://yuseonghwang.github.io/pc-quick-test/
+- **상태**: ✅ 2026-12-26 16:58 공개 발행 → https://yuseong-lab.tistory.com/25
+- **앱 주소**: https://yuseonghwang.github.io/pc-quick-test/
 - **본문 이미지 4장** — 저장소 `promo/`의 GitHub Pages 주소를 그대로 삽입하면 됩니다(대체텍스트 포함).
   1. `promo/01_monitor.png` — 모니터 테스트(불량화소 빨강 화면, 3/6)
   2. `promo/02_keyboard.png` — 키보드 테스트(5키 동시입력·눌러본 키 29/104)

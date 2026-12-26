@@ -1,7 +1,7 @@
 # 네이버 블로그 글 초안 — PC 주변기기 10초 테스트기
 
-- **상태**: 📝 초안 (배포 후 발행 예정)
-- **앱 주소(배포 시 `yuseonghwang`를 계정 이름으로 치환)**: https://yuseonghwang.github.io/pc-quick-test/
+- **상태**: 📝 네이버 블로그 업로드용 초안
+- **앱 주소**: https://yuseonghwang.github.io/pc-quick-test/
 - **올릴 이미지 4장** (이 초안과 같은 `promo/` 폴더에 있음 · 네이버 에디터에서 해당 위치에 업로드)
   1. `01_monitor.png` — 모니터 불량화소 테스트 화면(빨강 3/6)
   2. `02_keyboard.png` — 키보드 테스트 화면(5키 동시입력 · 눌러본 키 29/104)
